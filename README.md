@@ -19,7 +19,7 @@
 
 **Uyumluluk:** Windows 10/11 x64 · Barracuda X (2022) · USB alıcısı `1532:0552`.
 
-ZIP’i çıkarıp `BarracudaX.exe` dosyasını aç. Kurulum veya Python gerekmez.
+ZIP’i çıkarıp `BarracudaX.exe` dosyasını aç. Kurulum gerekmez.
 
 <details>
 <summary>Kaynak koddan çalıştır</summary>

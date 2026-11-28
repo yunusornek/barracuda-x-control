@@ -21,5 +21,6 @@ jobs:
         with:
           name: BarracudaX-win-x64
           path: |
+            artifacts/publish/BarracudaX.exe
             artifacts/BarracudaX-win-x64.zip
             artifacts/SHA256SUMS.txt

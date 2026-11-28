@@ -5,7 +5,7 @@
 <h1 align="center">Barracuda X Control</h1>
 <p align="center">Kulaklığının ayarları, tek bir küçük pencerede.</p>
 
-<p align="center"><a href="https://github.com/yunusornek/barracuda-x-control/releases/latest"><strong>Windows için indir ↓</strong></a></p>
+<p align="center"><a href="https://github.com/yunusornek/barracuda-x-control/releases/latest/download/BarracudaX.exe"><strong>Windows için indir ↓</strong></a></p>
 
 <table align="center"><tr>
   <td valign="top"><img src="docs/images/main.png" width="320" alt="Ana ekran"></td>
@@ -19,7 +19,7 @@
 
 **Uyumluluk:** Windows 10/11 x64 · Barracuda X (2022) · USB alıcısı `1532:0552`.
 
-ZIP’i çıkarıp `BarracudaX.exe` dosyasını aç. Kurulum gerekmez.
+`BarracudaX.exe` dosyasını indirip aç. Kurulum gerekmez.
 
 <details>
 <summary>Kaynak koddan çalıştır</summary>

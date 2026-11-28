@@ -1,0 +1,10 @@
+Barracuda X Control
+
+Portions of the USB protocol implementation are derived from Barracuda Linux:
+https://github.com/leag/razer-barracuda
+Copyright (c) 2026 Barracuda Status contributors.
+The MIT copyright and permission notice is reproduced in LICENSE.
+
+HIDSharp 2.6.4
+Copyright 2010-2025 James F. Bellinger.
+Apache License 2.0; full notice and license in licenses/HidSharp-LICENSE.txt.
